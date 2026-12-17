@@ -8,7 +8,7 @@ Le projet vise à identifier les thèmes de recherche émergents, classer les ar
 ## Équipe
 
 | Membre | Rôle |
-
+| --- | --- |
 | Philippe Peng | Chef de projet |
 | Rémi Paillaud-Iwabuchi | Data / Machine Learning |
 | Talulah Charles | Développement back-end |
