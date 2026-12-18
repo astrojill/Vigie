@@ -1,7 +1,7 @@
 
-# Radar IA
+# Vigie
 
-**Radar IA** est une application web de veille scientifique dédiée aux articles de recherche en intelligence artificielle publiés sur [arXiv](https://arxiv.org/).
+**Vigie** est une application web de veille scientifique dédiée aux articles de recherche en intelligence artificielle publiés sur [arXiv](https://arxiv.org/).
 
 Le projet vise à identifier les thèmes de recherche émergents, classer les articles pertinents et générer des synthèses quotidiennes et hebdomadaires en français pour faciliter la veille scientifique.
 
@@ -16,7 +16,7 @@ Le projet vise à identifier les thèmes de recherche émergents, classer les ar
 
 ## Objectifs
 
-Radar IA a pour objectif de simplifier le suivi des publications scientifiques en intelligence artificielle grâce à :
+Vigie a pour objectif de simplifier le suivi des publications scientifiques en intelligence artificielle grâce à :
 
 - La collecte quotidienne des nouveaux articles arXiv.
 - Le regroupement des articles par thème à l'aide de techniques de topic modeling.
